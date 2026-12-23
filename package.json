@@ -1,0 +1,31 @@
+{
+  "name": "mht-to-pdf-desktop",
+  "productName": "MHT-PDF",
+  "version": "5.0.0",
+  "description": "Converts MHT/MHTML web archives to PDF on Windows and Linux, offline, with real text and bookmarks",
+  "main": "src/main/main.js",
+  "desktopName": "mht-pdf.desktop",
+  "author": "The Simple MHT to PDF converter authors",
+  "homepage": "https://github.com/MolNi1993/Simple-MHT-to-PDF-converter-Desktop",
+  "license": "Apache-2.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/run-tests.js",
+    "dist": "node scripts/build.js"
+  },
+  "dependencies": {
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "pe-library": "2.0.3",
+    "playwright-core": "1.66.1",
+    "resedit": "3.1.1"
+  }
+}

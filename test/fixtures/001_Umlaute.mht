@@ -1,0 +1,18 @@
+Subject: 001_Umlaute.mht
+MIME-Version: 1.0
+Content-Type: multipart/related; type="text/html";
+ boundary="===============3012739973873566277=="
+
+--===============3012739973873566277==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+Content-Location: https://example.invalid/001_Umlaute.mht.html
+
+<!DOCTYPE html><html lang=3D"de"><meta charset=3D"utf-8"><title>Umlaute</titl=
+e><body><h1>Gr=C3=B6=C3=9Fe und Stra=C3=9Fe</h1><p>=C3=84=C3=96=C3=9C =C3=A4=
+=C3=B6=C3=BC =C3=9F =E2=80=93 Franz=C3=B6sisch: =C3=A9 =C3=A8 =C3=AA =C3=A7 =
+=C5=93.</p><p>0123456789 =C2=B7 Euro: =E2=82=AC =C2=B7 Pfeil =E2=86=92</p></b=
+ody></html>
+
+--===============3012739973873566277==--

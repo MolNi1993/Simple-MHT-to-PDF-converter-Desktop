@@ -1,0 +1,18 @@
+Subject: 002_Tabelle.mhtml
+MIME-Version: 1.0
+Content-Type: multipart/related; type="text/html";
+ boundary="===============7945054380974632411=="
+
+--===============7945054380974632411==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+Content-Location: https://example.invalid/002_Tabelle.mhtml.html
+
+<!DOCTYPE html><html lang=3D"de"><meta charset=3D"utf-8"><title>Tabelle</titl=
+e><body><h1>Eine kleine Tabelle</h1><table border=3D"1"><tr><th>Datei</th><th=
+>Wert</th></tr><tr><td>Erste Zeile</td><td>12</td></tr><tr><td>Zweite Zeile</=
+td><td>34</td></tr></table><p>Dieser Text muss im Lesemodus erscheinen.</p></=
+body></html>
+
+--===============7945054380974632411==--

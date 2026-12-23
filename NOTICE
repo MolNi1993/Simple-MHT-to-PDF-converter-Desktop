@@ -1,0 +1,15 @@
+Simple MHT to PDF converter Desktop ("MHT → PDF")
+Copyright 2026 The Simple MHT to PDF converter authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+It is the desktop edition of the Android app "Simple MHT to PDF converter".
+
+It includes third-party software; the license texts are in the folder "licenses":
+- Electron 45.8.2, MIT License, with Chromium and Node.js under their own licenses
+  (LICENSES.chromium.html in the program folder).
+- pdf-lib 1.17.1 with standard-fonts, upng, pako and tslib, MIT, Zlib and 0BSD licenses.
+- pdf.js (pdfjs-dist) 6.5.438, Copyright Mozilla Foundation, Apache License, Version 2.0.
+- Glyph names from the Adobe Glyph List, Copyright Adobe Systems Incorporated, BSD license
+  (src/pdf/glyphnames.json).
+- Glyph outlines of the Roboto font (Apache License, Version 2.0) inside
+  test/fixtures/webview_type3_sample.pdf; this file is not part of the packages.
