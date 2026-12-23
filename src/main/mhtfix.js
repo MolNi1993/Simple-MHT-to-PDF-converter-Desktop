@@ -25,7 +25,7 @@ function split(text) {
 }
 function decodeBody(body, encoding) {
   if (encoding === 'base64') return Buffer.from(body, 'base64').toString('latin1');
-  if (encoding === 'quoted-printable') return body.replace(/[ \t]*=\r?\n/g, '').replace(/=([0-9A-Fa-f]{2})/g, (_, h) => String.fromCharCode(parseInt(h, 16)));
+  if (encoding === 'quoted-printable') return body.replace(/=[ \t]*\r?\n/g, '').replace(/=([0-9A-Fa-f]{2})/g, (_, h) => String.fromCharCode(parseInt(h, 16)));
   return body;
 }
 

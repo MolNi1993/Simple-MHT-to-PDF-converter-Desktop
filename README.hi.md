@@ -13,7 +13,7 @@
   <a href="LICENSE"><img alt="लाइसेंस: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D4">
   <img alt="Linux x86-64" src="https://img.shields.io/badge/Linux-x86--64-FCC624">
-  <a href="../../releases/latest"><img alt="संस्करण 5" src="https://img.shields.io/badge/Version-5-success"></a>
+  <a href="../../releases/latest"><img alt="संस्करण 5.1" src="https://img.shields.io/badge/Version-5.1-success"></a>
   <img alt="इंटरनेट कनेक्शन की ज़रूरत नहीं" src="https://img.shields.io/badge/Internet-not%20required-lightgrey">
 </p>
 
@@ -52,23 +52,23 @@
 
 | सिस्टम | फ़ाइल |
 |---|---|
-| Windows 10/11 | `Simple-MHT-to-PDF-converter-Desktop-v5-Windows-x64-Setup.exe` |
-| Debian, Ubuntu, Linux Mint | `Simple-MHT-to-PDF-converter-Desktop-v5-Linux-amd64.deb` |
-| कोई भी दूसरा डिस्ट्रीब्यूशन | `Simple-MHT-to-PDF-converter-Desktop-v5-Linux-x86_64.AppImage` |
+| Windows 10/11 | `Simple-MHT-to-PDF-converter-Desktop-v5.1-Windows-x64-Setup.exe` |
+| Debian, Ubuntu, Linux Mint | `Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-amd64.deb` |
+| कोई भी दूसरा डिस्ट्रीब्यूशन | `Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-x86_64.AppImage` |
 
 **Windows:** सेटअप फ़ाइल चलाएँ। यह मौजूदा उपयोगकर्ता के लिए एडमिनिस्ट्रेटर अधिकारों के बिना इंस्टॉल होती है। इंस्टॉलर पर डिजिटल हस्ताक्षर नहीं है, इसलिए SmartScreen चेतावनी दिखा सकता है (“More info” → “Run anyway”)।
 
 **Debian, Ubuntu, Linux Mint:**
 
 ```bash
-sudo apt install ./Simple-MHT-to-PDF-converter-Desktop-v5-Linux-amd64.deb
+sudo apt install ./Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-amd64.deb
 ```
 
 **AppImage:**
 
 ```bash
-chmod +x Simple-MHT-to-PDF-converter-Desktop-v5-Linux-x86_64.AppImage
-./Simple-MHT-to-PDF-converter-Desktop-v5-Linux-x86_64.AppImage
+chmod +x Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-x86_64.AppImage
+./Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-x86_64.AppImage
 ```
 
 रिलीज़ पेज पर `SHA256SUMS.txt` में सभी फ़ाइलों के चेकसम हैं।

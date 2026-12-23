@@ -13,7 +13,7 @@
   <a href="LICENSE"><img alt="Lizenz: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D4">
   <img alt="Linux x86-64" src="https://img.shields.io/badge/Linux-x86--64-FCC624">
-  <a href="../../releases/latest"><img alt="Version 5" src="https://img.shields.io/badge/Version-5-success"></a>
+  <a href="../../releases/latest"><img alt="Version 5.1" src="https://img.shields.io/badge/Version-5.1-success"></a>
   <img alt="Keine Internetverbindung nötig" src="https://img.shields.io/badge/Internet-not%20required-lightgrey">
 </p>
 
@@ -52,23 +52,23 @@
 
 | System | Datei |
 |---|---|
-| Windows 10/11 | `Simple-MHT-to-PDF-converter-Desktop-v5-Windows-x64-Setup.exe` |
-| Debian, Ubuntu, Linux Mint | `Simple-MHT-to-PDF-converter-Desktop-v5-Linux-amd64.deb` |
-| Jede andere Distribution | `Simple-MHT-to-PDF-converter-Desktop-v5-Linux-x86_64.AppImage` |
+| Windows 10/11 | `Simple-MHT-to-PDF-converter-Desktop-v5.1-Windows-x64-Setup.exe` |
+| Debian, Ubuntu, Linux Mint | `Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-amd64.deb` |
+| Jede andere Distribution | `Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-x86_64.AppImage` |
 
 **Windows:** Die Setup-Datei ausführen. Sie installiert für den aktuellen Benutzer ohne Administratorrechte. Der Installer ist nicht signiert, deshalb kann SmartScreen warnen („Weitere Informationen“ → „Trotzdem ausführen“).
 
 **Debian, Ubuntu, Linux Mint:**
 
 ```bash
-sudo apt install ./Simple-MHT-to-PDF-converter-Desktop-v5-Linux-amd64.deb
+sudo apt install ./Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-amd64.deb
 ```
 
 **AppImage:**
 
 ```bash
-chmod +x Simple-MHT-to-PDF-converter-Desktop-v5-Linux-x86_64.AppImage
-./Simple-MHT-to-PDF-converter-Desktop-v5-Linux-x86_64.AppImage
+chmod +x Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-x86_64.AppImage
+./Simple-MHT-to-PDF-converter-Desktop-v5.1-Linux-x86_64.AppImage
 ```
 
 `SHA256SUMS.txt` auf der Release-Seite enthält die Prüfsummen aller Dateien.

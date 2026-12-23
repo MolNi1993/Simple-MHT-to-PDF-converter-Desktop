@@ -66,6 +66,9 @@ function archives() {
   ok(html.includes('src="https://mht.invalid/C:/Export/Bericht-Dateien/image001.png"'), 'absolute reference renamed');
   ok(html.includes('href="file:///C:/Export/Anderes.docx"'), 'links to other files stay as they are');
   ok(html.includes('Gr\u00f6\u00dfe'), 'windows-1252 bytes preserved');
+  const spaces = repair(Buffer.from(['MIME-Version: 1.0', 'Content-Type: multipart/related; boundary=B', '', '--B', 'Content-Type: text/html', 'Content-Transfer-Encoding: quoted-printable', 'Content-Location: file:///C:/a.htm', '',
+    '<p>mit =', 'Umlauten=20=  ', '=E4=F6=', '=FC</p><img src=3D"file:///C:/b.png">', '--B', 'Content-Type: image/png', 'Content-Location: file:///C:/b.png', '', 'x', '--B--', ''].join('\r\n'))).toString('latin1');
+  equal(Buffer.from(/base64\r\n\r\n([\s\S]*?)\r\n--/.exec(spaces)[1], 'base64').toString('latin1').trimEnd(), '<p>mit Umlauten \u00e4\u00f6\u00fc</p><img src="https://mht.invalid/C:/b.png">', 'spaces before a soft line break are kept');
   ok(renameLocalParts(Buffer.from('Content-Location: file:///x\r\n\r\nkein Archiv')) === null, 'text without parts is ignored');
 }
 

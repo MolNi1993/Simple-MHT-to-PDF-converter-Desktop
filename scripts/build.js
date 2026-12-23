@@ -17,7 +17,7 @@ const root = path.join(__dirname, '..');
 const NAME = 'MHT → PDF';
 const REPOSITORY = 'Simple-MHT-to-PDF-converter-Desktop';
 const AUTHORS = 'The Simple MHT to PDF converter authors';
-const version = pkg.version.replace(/(?:\.0)+$/, '');               // 5.0.0 → 5
+const version = pkg.version.replace(/(?:\.0)+$/, '');               // 5.1.0 → 5.1
 const file = (suffix) => `${REPOSITORY}-v${version}-${suffix}`;
 
 const comment = {

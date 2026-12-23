@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.1 – 2026-12-23
+
+- Fixed: single spaces were missing in the PDF for some web archives with `file:` addresses, for example pages saved from the disk (“with umlauts” became “withumlauts”). PDFs of such archives should be created again.
+
 ## 5 – 2026-12-23
 
 First release of the desktop edition for Windows and Linux. It has the functions of version 5 of the Android app:
